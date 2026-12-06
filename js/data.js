@@ -19,6 +19,8 @@ const SITE = {
   updated: "November 5, 2026",
   // The "Gifts" header link shows on pages built up to this date (the /gifts/ page itself stays live).
   giftNavUntil: "2026-12-31",
+  // The "Holiday gift guides" strip on the home page shows up to and including this date.
+  holidayStripUntil: "2026-12-26",
 };
 
 const CATEGORIES = [

@@ -75,6 +75,21 @@ const ROOT = typeof document === "undefined" ? "../../" : (document.body.dataset
 const guideUrl = (slug, r = ROOT) => `${r}guides/${slug}/`;
 // Gift guides, listed together on the /gifts/ hub.
 const isGiftPost = p => /gift|stocking-stuffer/.test(p.slug);
+// Home page "Holiday gift guides" strip: baked in by the build, removed in the browser after SITE.holidayStripUntil.
+const holidayOn = () => new Date().toISOString().slice(0, 10) <= SITE.holidayStripUntil;
+function holidayStripHtml(r = ROOT) {
+  const gifts = POSTS.filter(isGiftPost);
+  if (!holidayOn() || !gifts.length) return "";
+  const label = p => p.title.replace(/^The Best /, "").split(/ \(|:/)[0];
+  return `
+    <section class="holiday" aria-label="Holiday gift guides">
+      <div class="container holiday-inner">
+        <p class="holiday-title">${icon("gift")}<span>Holiday gift guides</span></p>
+        <div class="holiday-links">${gifts.map(p => `<a class="chip" href="${guideUrl(p.slug, r)}">${esc(label(p))}</a>`).join("")}</div>
+        <a class="link-arrow" href="${r}gifts/">All gift guides ${icon("arrow")}</a>
+      </div>
+    </section>`;
+}
 // Category hubs are static pages at category/<id>/ (built by tools/build.mjs).
 const catUrl = (id, r = ROOT) => `${r}category/${id}/`;
 
@@ -226,6 +241,7 @@ function postCard(post, r = ROOT) {
 
 const pages = {
   home() {
+    if (!holidayOn()) document.querySelector(".holiday")?.remove();
     document.getElementById("catGrid").innerHTML = CATEGORIES.map(categoryCard).join("");
     document.getElementById("guideGrid").innerHTML = POSTS.filter(p => p.cat === "coffee").slice(0, 3).map(p => postCard(p)).join("");
 

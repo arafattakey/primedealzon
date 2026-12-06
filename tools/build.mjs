@@ -104,8 +104,8 @@ const amazonData = join(root, 'js/amazon-data.js');
 if (existsSync(amazonData)) vm.runInContext(readFileSync(amazonData, 'utf8'), ctx, { filename: 'js/amazon-data.js' });
 vm.runInContext(`var POSTS = ${JSON.stringify(POSTS)};`, ctx);
 vm.runInContext(readFileSync(join(root, 'js/site.js'), 'utf8'), ctx, { filename: 'js/site.js' });
-const { guideHtml, hubHtml, giftHubHtml, isGiftPost, headerHtml, footerHtml, esc, catById, postType } =
-  vm.runInContext('({ guideHtml, hubHtml, giftHubHtml, isGiftPost, headerHtml, footerHtml, esc, catById, postType })', ctx);
+const { guideHtml, hubHtml, giftHubHtml, holidayStripHtml, isGiftPost, headerHtml, footerHtml, esc, catById, postType } =
+  vm.runInContext('({ guideHtml, hubHtml, giftHubHtml, holidayStripHtml, isGiftPost, headerHtml, footerHtml, esc, catById, postType })', ctx);
 
 const base = SITE.url.endsWith('/') ? SITE.url : SITE.url + '/';
 const json = (o) => JSON.stringify(o, null, 2).replace(/</g, '\\u003c');
@@ -257,6 +257,7 @@ function refreshRootPage(file, key) {
     .replace(/<div class="disclosure-bar">[\s\S]*?<\/div>/, DISCLOSURE(r))
     .replace(/<header class="site-header" id="site-header">[\s\S]*?<\/header>/, `<header class="site-header" id="site-header">${headerHtml(r, key)}</header>`)
     .replace(/<footer class="site-footer" id="site-footer">[\s\S]*?<\/footer>/, `<footer class="site-footer" id="site-footer">${footerHtml(r)}</footer>`)
+    .replace(/<!-- holiday-strip -->[\s\S]*?<!-- \/holiday-strip -->/, () => `<!-- holiday-strip -->${holidayStripHtml(r)}<!-- /holiday-strip -->`)
     .replace(/(href|src)="category\.html\?cat=([a-z-]+)"/g, (m, a, id) => `${a}="category/${id}/"`);
   writeFileSync(p, h);
 }
