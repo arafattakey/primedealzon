@@ -77,6 +77,11 @@ const PRODUCTS = [
   { asin: "B0797T2FYL", cat: "coffee", brand: "Wacaco", title: "Wacaco Nanopresso Portable Espresso Maker", blurb: "A hand-pumped espresso maker for travel and camping. No battery or power needed.", badge: "For travelers" },
   { asin: "B0016J76CE", cat: "coffee", brand: "Dreamfarm", title: "Dreamfarm Grindenstein Espresso Knock Box", blurb: "A small knock box that sits on the drip tray, with a rubber-sleeved bar that protects the portafilter.", badge: "Tidy counter" },
 
+  // Coffee: single-serve pod machines
+  { asin: "B09715G57M", cat: "coffee", brand: "Keurig", title: "Keurig K-Express Single Serve Coffee Maker", blurb: "Brews 8, 10 or 12 oz from any K-Cup pod, with a Strong button and a 42 oz removable reservoir.", badge: "Best Keurig for most" },
+  { asin: "B0DVD67F76", cat: "coffee", brand: "Nespresso", title: "Nespresso Vertuo Pop+ by De'Longhi", blurb: "Compact one-button machine that brews espresso through 12 oz coffee with a thick foam on top. Uses Vertuo capsules only.", badge: "Best for foam-topped coffee" },
+  { asin: "B073ZGWN12", cat: "coffee", brand: "Nespresso", title: "Nespresso Essenza Mini by Breville (Original line)", blurb: "A small 19-bar machine that brews espresso and lungo, and takes Original-line capsules from many brands.", badge: "Best for espresso shots" },
+
   // Coffee: gifts and accessories
   { asin: "B0047BIWSK", cat: "coffee", brand: "AeroPress", title: "AeroPress Original Coffee Press", blurb: "A cult-favorite single-cup brewer: about 2 minutes to brew and clean, and tough enough to travel.", badge: "Top gift" },
   { asin: "B0000AN3QI", cat: "coffee", brand: "Bialetti", title: "Bialetti Moka Express Stovetop Espresso Maker, 3 Cup", blurb: "The original Italian moka pot, still made in Italy. Strong, espresso-style coffee on any stovetop.", badge: "Classic" },

@@ -22,6 +22,21 @@ const POSTS = [
   ]
  },
  {
+  "slug": "keurig-vs-nespresso",
+  "type": "compare",
+  "cat": "coffee",
+  "title": "Keurig vs Nespresso (2026): Which Pod Machine Fits You?",
+  "excerpt": "Keurig vs Nespresso compared by coffee per pod, cup size, pod lock-in, upkeep and owner complaints, so you can pick the right pod machine the first time.",
+  "date": "2026-12-29",
+  "read": "8 min read",
+  "products": [
+   "B09715G57M",
+   "B0DVD67F76",
+   "B073ZGWN12",
+   "B07SMMH8G7"
+  ]
+ },
+ {
   "slug": "coffee-gifts-for-dad",
   "type": "guide",
   "cat": "coffee",
