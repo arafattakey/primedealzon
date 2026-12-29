@@ -13,6 +13,20 @@
       "p": "A good drip coffee maker should do three things well: get the water hot enough, spread it evenly over the grounds, and keep coffee warm without cooking it. Fancy displays come second. We narrowed Amazon's huge coffee aisle to four machines that do the basics right, each for a different kind of coffee drinker."
     },
     {
+      "h": "The picks at a glance"
+    },
+    {
+      "table": {
+        "head": ["Coffee maker", "Best for", "Key spec", "Main drawback"],
+        "rows": [
+          ["Ninja Fresh Brew CE251", "Most kitchens", "12 cups, classic and rich brew settings", "Costs more than entry-level machines"],
+          ["Cuisinart PerfecTemp", "Big households", "14 cups, 24-hour timer, adjustable warming plate", "More capacity than one or two people need"],
+          ["BLACK+DECKER Vortex", "Good value with a timer", "12 cups, programmable, showerhead brewing", "Smaller pot than the Cuisinart"],
+          ["BLACK+DECKER Easy On/Off", "Offices, dorms, no-fuss brewing", "12 cups, one switch", "No clock or programming"]
+        ]
+      }
+    },
+    {
       "h": "Best overall: Ninja Fresh Brew"
     },
     {

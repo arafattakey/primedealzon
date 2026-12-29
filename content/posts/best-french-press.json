@@ -13,6 +13,19 @@
       "p": "A French press is the simplest way to make rich, full-bodied coffee. There's no paper filter, so more of the coffee's oils end up in your cup. There's also nothing electronic to break. You need coarse grounds, hot water and four minutes. The differences between presses come down to material, filter quality and size."
     },
     {
+      "h": "The picks at a glance"
+    },
+    {
+      "table": {
+        "head": ["Press", "Best for", "Key spec", "Main drawback"],
+        "rows": [
+          ["Veken 34 oz", "Most people: about four mugs", "Borosilicate glass, four-layer steel filter", "Glass can break"],
+          ["Utopia Kitchen, 34 oz", "Busy sinks and camping", "Double-walled 304 stainless steel, four-layer filter", "You can't see the brew inside"],
+          ["Bodum Chambord, 12 oz", "One coffee drinker", "Classic design, made in Portugal", "Only makes one large mug or two small cups"]
+        ]
+      }
+    },
+    {
       "h": "Best overall: Veken 34 oz French Press"
     },
     {

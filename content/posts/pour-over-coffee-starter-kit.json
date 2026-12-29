@@ -13,6 +13,21 @@
       "p": "Pour-over coffee is clean, bright and easy to fine-tune, and the gear is cheaper than most coffee makers. You need three things: a dripper, the right paper filters and a kettle that pours slowly. Add a burr grinder and you have the same setup many specialty cafés use."
     },
     {
+      "h": "The picks at a glance"
+    },
+    {
+      "table": {
+        "head": ["Gear", "Best for", "Key spec", "Main drawback"],
+        "rows": [
+          ["Hario V60 Ceramic, 02", "Brewing at home", "Porcelain, holds heat well, one to four cups", "Can break, unlike the plastic one"],
+          ["Hario V60 Plastic, 02", "First-timers and travel", "Same V60 cone, weighs almost nothing", "Plastic, not porcelain"],
+          ["Hario V60 Paper Filters, 02", "Either dripper above", "V60 cone shape, 200 filters", "Need a rinse to avoid a papery taste"],
+          ["Cosori Gooseneck Kettle", "Hitting about 200°F every time", "Five temperature presets, 60-minute keep-warm", "More features than the pour itself needs"],
+          ["Chefman Gooseneck Kettle", "A gooseneck pour without extras", "0.8 L, one switch, boil-dry protection", "No temperature presets"]
+        ]
+      }
+    },
+    {
       "h": "1. The dripper: Hario V60"
     },
     {
