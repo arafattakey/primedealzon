@@ -22,6 +22,20 @@ const POSTS = [
   ]
  },
  {
+  "slug": "why-does-my-cold-brew-taste-sour",
+  "type": "howto",
+  "cat": "coffee",
+  "title": "Why Does My Cold Brew Taste Sour? 7 Causes and How to Fix It",
+  "excerpt": "Why does my cold brew taste sour? Check if it's weak, bright or spoiled, then fix it with a steep-time chart, exact ratios and a sudden-change checklist.",
+  "date": "2026-12-30",
+  "read": "8 min read",
+  "products": [
+   "B09B4CB7C1",
+   "B07CSKGLMM",
+   "B07C36HVWK"
+  ]
+ },
+ {
   "slug": "keurig-vs-nespresso",
   "type": "compare",
   "cat": "coffee",
