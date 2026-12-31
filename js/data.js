@@ -73,7 +73,7 @@ const PRODUCTS = [
   { asin: "B01M0CLQ72", cat: "coffee", brand: "Tovolo", title: "Tovolo King Cube Silicone Ice Cube Trays, Set of 2", blurb: "Two silicone trays that make 2-inch cubes. Freeze cold brew in them so iced coffee doesn't get watery.", badge: "Coffee ice cubes" },
 
   // Coffee: espresso
-  { asin: "B0B1JPPG2L", cat: "coffee", brand: "Breville", title: "Breville Bambino Espresso Machine (BES450BSS)", blurb: "A compact espresso machine with fast heat-up, digital temperature control and an automatic steam wand. Needs a separate grinder.", badge: "First espresso machine" },
+  { asin: "B0B1JPPG2L", cat: "coffee", brand: "Breville", title: "Breville Bambino Espresso Machine (BES450BSS)", blurb: "A compact espresso machine with fast heat-up, digital temperature control and a manual steam wand. Needs a separate grinder.", badge: "First espresso machine" },
   { asin: "B0797T2FYL", cat: "coffee", brand: "Wacaco", title: "Wacaco Nanopresso Portable Espresso Maker", blurb: "A hand-pumped espresso maker for travel and camping. No battery or power needed.", badge: "For travelers" },
   { asin: "B0016J76CE", cat: "coffee", brand: "Dreamfarm", title: "Dreamfarm Grindenstein Espresso Knock Box", blurb: "A small knock box that sits on the drip tray, with a rubber-sleeved bar that protects the portafilter.", badge: "Tidy counter" },
 

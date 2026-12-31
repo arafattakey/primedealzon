@@ -22,6 +22,19 @@ const POSTS = [
   ]
  },
  {
+  "slug": "why-is-my-espresso-sour",
+  "type": "howto",
+  "cat": "coffee",
+  "title": "Why Is My Espresso Sour? Fix It With a Scale and a Timer",
+  "excerpt": "Why is my espresso sour? Usually the shot ran too fast. Time it, weigh it, then use this chart to fix the grind, basket, heat or beans in the right order.",
+  "date": "2026-12-31",
+  "read": "8 min read",
+  "products": [
+   "B09B4CB7C1",
+   "B0BW272XCV"
+  ]
+ },
+ {
   "slug": "why-does-my-cold-brew-taste-sour",
   "type": "howto",
   "cat": "coffee",

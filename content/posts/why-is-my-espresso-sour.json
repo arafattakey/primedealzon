@@ -1,0 +1,193 @@
+{
+  "slug": "why-is-my-espresso-sour",
+  "type": "howto",
+  "cat": "coffee",
+  "keyword": "why is my espresso sour",
+  "title": "Why Is My Espresso Sour? Fix It With a Scale and a Timer",
+  "excerpt": "Why is my espresso sour? Usually the shot ran too fast. Time it, weigh it, then use this chart to fix the grind, basket, heat or beans in the right order.",
+  "date": "2026-12-31",
+  "read": "8 min read",
+  "body": [
+    {
+      "p": "Espresso usually tastes sour because it's under-extracted: the water ran through too fast, or it wasn't hot enough, and it left the sweeter flavors behind in the grounds. Start with one test. Put 18 g of coffee in the basket, stop the shot at 36 g in the cup, and time it. If it took less than about 25 seconds, grind finer and pull it again. If it took 25 to 32 seconds and still tastes sour, the cause is probably heat, uneven flow or the beans, and grinding finer may not help."
+    },
+    {
+      "h": "What your shot time tells you"
+    },
+    {
+      "p": "This chart assumes a double shot of 18 g in and 36 g out, with the clock started when you press the button. If your basket holds less, keep the same 1:2 ratio, such as 16 g in and 32 g out."
+    },
+    {
+      "table": {
+        "head": ["Time to reach 36 g", "How it tastes", "Most likely cause", "First fix"],
+        "rows": [
+          ["Under 15 seconds", "Sharp, thin, watery", "Grind far too coarse, or too little coffee", "Weigh the dose, then go several steps finer"],
+          ["15 to 24 seconds", "Sour with a short finish", "Grind a little too coarse", "Go one step finer at a time"],
+          ["25 to 32 seconds", "Sour, and the first shot of the day", "Cold portafilter, basket or cup", "Run hot water through the empty portafilter first"],
+          ["25 to 32 seconds", "Sour on every shot", "Light roast, or beans that are too fresh", "Let more liquid through, or rest the beans"],
+          ["Any time, with spurts or sprays", "Sour and bitter together", "Channeling (water found a gap in the coffee)", "Break up clumps, level the grounds, tamp flat"],
+          ["Over 35 seconds", "Harsh, dry, burnt", "Over-extracted. This one is bitter, not sour", "Grind coarser"]
+        ]
+      }
+    },
+    {
+      "h": "First, make sure it's sour and not bitter"
+    },
+    {
+      "p": "This matters because the two problems have opposite fixes, and they're easy to mix up. In one taste study of about 1,000 people, calling a sour sample bitter was the most common mistake. Even Breville's manual for the Bambino describes an under-extracted shot as \"bitter/sharp, weak and watery.\""
+    },
+    {
+      "p": "Sour is like biting a lemon: it makes your mouth water, and it fades quickly. Bitter is like strong black tea or burnt toast: it dries your mouth and lingers. If you can't decide, trust the clock. A thin shot that gushed out in 12 seconds is under-extracted, whatever you call the taste."
+    },
+    {
+      "p": "You may also read that over-extraction makes espresso sour. Baratza, Breville and most roasters say the opposite, and grinding coarser would make a fast, sour shot worse."
+    },
+    {
+      "h": "The 7 causes, in the order to check them"
+    },
+    {
+      "h": "1. The grind is too coarse"
+    },
+    {
+      "p": "This is the most common cause. Coarse grounds let water rush through before it can pick up much sweetness. Baratza's own dial-in recipe is 18 g in and 36 g out in 25 to 32 seconds, with a simple rule: sour or fast means go finer, bitter or slow means go coarser."
+    },
+    {
+      "p": "Move in small steps, and only change the setting while the grinder is running or empty unless its manual says otherwise. A little coffee from the old setting stays inside, so throw away the first few grams after a change, or judge by the second shot."
+    },
+    {
+      "h": "2. The dose is off"
+    },
+    {
+      "p": "A half-filled basket gives the water very little to push against. Check what your basket is made for. Breville lists 8 to 11 g for the Bambino's 1-cup basket and 16 to 19 g for its 2-cup basket, so 14 g in the bigger one will run fast at almost any grind. Weigh every dose while you're fixing a sour shot."
+    },
+    {
+      "h": "3. The machine's button is hiding the problem"
+    },
+    {
+      "p": "Many home machines stop by volume and not by time. The Bambino's 2-cup button, for example, is preset to about 60 ml. It pours that amount whether it takes 12 seconds or 30, so a bad shot and a good one look the same size in the cup. Time it yourself."
+    },
+    {
+      "p": "Watch when the first drops appear, too. Breville's guide says flow should start 8 to 12 seconds after you press the button. If it starts within 6, the shot is under-extracted. Other machines differ, so check your manual."
+    },
+    {
+      "h": "4. The portafilter is cold"
+    },
+    {
+      "p": "The portafilter is a heavy piece of metal, and a cold one pulls heat out of the water just as it reaches the coffee. This is the usual reason the first shot of the morning is sour and the second is better."
+    },
+    {
+      "p": "A machine that says it's ready in seconds has heated its water, not the metal around it. Lock in the portafilter with an empty basket and run a shot of plain water through it into your cup. That warms all three. Then dry the basket, add the coffee and brew right away."
+    },
+    {
+      "h": "5. Water is channeling through the coffee"
+    },
+    {
+      "p": "If the grounds are clumpy or tilted, water drills through the weak spot and ignores the rest. The coffee around the hole is under-extracted and the coffee beside it is over-extracted, so you taste sour and bitter at once. Look for spurting, a stream that turns pale early on one side, or a small hole in the used coffee."
+    },
+    {
+      "p": "Stir the grounds in the basket with a thin needle or an opened paper clip to break up clumps, tap to level them, then tamp straight down. Level matters more than force."
+    },
+    {
+      "h": "6. The beans are too light, too fresh or too old"
+    },
+    {
+      "p": "Light roasts are harder to extract, and their acidity is part of the flavor. Breville suggests using beans 5 to 20 days after the roast date. Coffee roasted two days ago is still full of gas, which pushes back against the water and makes shots uneven. Old coffee pours too fast. Buy a bag with a roast date on it, not just a best-by date."
+    },
+    {
+      "p": "While you're learning, a medium or medium-dark roast with chocolate or nut notes is much easier to get right than a fruity light roast."
+    },
+    {
+      "h": "7. You descaled it and didn't rinse enough"
+    },
+    {
+      "p": "If a machine that made good coffee last week is suddenly sour, ask when it was last descaled. For the Stilosa, poor rinsing after descaling is the only cause De'Longhi's support page lists for an acid taste. Descalers are acids, so leftovers taste sour. Run at least one full tank of fresh water through the brew head and the steam wand, or follow the rinse steps in your manual."
+    },
+    {
+      "h": "Which basket do you have?"
+    },
+    {
+      "p": "Look at the bottom of the basket from the outside. Many small holes means single wall, also called non-pressurized. One tiny hole means dual wall, or pressurized. They need different fixes."
+    },
+    {
+      "table": {
+        "head": ["", "Single wall", "Dual wall (pressurized)"],
+        "rows": [
+          ["Made for", "Fresh beans you grind yourself", "Pre-ground coffee"],
+          ["What controls the flow", "Your grind, dose and tamp", "Mostly the tiny exit hole"],
+          ["If the shot is sour", "Grind finer", "Fill to the correct dose, preheat, try fresher or darker coffee"],
+          ["Watch out for", "Supermarket pre-ground is usually too coarse", "Crema looks good even when the coffee is weak"]
+        ]
+      }
+    },
+    {
+      "p": "If you're using pre-ground coffee in a single wall basket, that mismatch may be the whole problem. Switch to the dual wall basket and try again before you buy anything."
+    },
+    {
+      "h": "Fix it in five shots"
+    },
+    {
+      "ul": [
+        "Shot 1: Preheat with plain water. Pull 18 g in, 36 g out, and write down the time and taste.",
+        "Shot 2: If it ran under 25 seconds, grind finer. Keep the dose and the yield the same.",
+        "Shot 3: Repeat until you land between 25 and 32 seconds. Discard a few grams after each grind change.",
+        "Shot 4: Time is right but it's still sour? Keep the grind and stop at 45 g instead of 36 g. The extra water pulls out more sweetness, though the shot will be a little lighter.",
+        "Shot 5: Still sour? Raise the brew temperature by a degree or two if your machine allows it. If it doesn't, try a darker roast."
+      ]
+    },
+    {
+      "tip": "If going finer makes the shot more sour, stop. Very fine grounds clump, and the water punches a channel through them. Go back a step or two, spend more care on leveling, and let the shot run longer instead."
+    },
+    {
+      "h": "Can you save a sour shot?"
+    },
+    {
+      "p": "Not completely, but milk helps. Its fat and sugar soften the sharp edge, so a slightly sour shot can still make a decent latte. Don't turn it into an Americano, because hot water thins the body and leaves the sourness easy to taste. If the shot gushed out in 10 seconds, pour it away."
+    },
+    {
+      "h": "Gear that helps, if you need it"
+    },
+    {
+      "p": "Try the free fixes first. If you keep getting stuck, these are the two tools that matter most, and both were in stock on Amazon the day we published."
+    },
+    {
+      "p": "A scale with a timer lets you run the test at the top of this page. The Greater Goods reads to 0.1 g and has the timer built in. The drawback for espresso is its size: it's about 5 by 7.5 inches, so measure your drip tray first. If it doesn't fit, weigh the dose and then the finished shot, and time it with your phone."
+    },
+    {
+      "product": "B09B4CB7C1"
+    },
+    {
+      "p": "If your grinder is on its finest setting and shots still gush, no technique will fix that. Most grinders sold for drip coffee can't go fine enough for a single wall basket. The Baratza Encore ESP is built for it: settings 1 to 20 are small espresso steps, and 21 to 40 cover filter coffee. The manual suggests starting at 15 for 18 g of medium roast, with a lower number for light roasts. It also comes with shims that shift the range finer if you run out of room. Owners do report static and stray fine grounds at the espresso end, and it's a big purchase to fix one bad bag of beans."
+    },
+    {
+      "product": "B0BW272XCV"
+    },
+    {
+      "faq": [
+        {
+          "q": "Does sour espresso mean I should grind finer or coarser?",
+          "a": "Finer, if the shot ran fast. Aim for 25 to 32 seconds for 18 g in and 36 g out. If the time is already in that range, leave the grind alone and check the preheating, the tamp and the beans."
+        },
+        {
+          "q": "Why is my espresso sour even at 30 seconds?",
+          "a": "The time can look right when the coffee isn't. Common reasons are a cold portafilter, a light roast, water channeling through one spot, or a shot stopped too short. Preheat first, then try letting it run to about 45 g from 18 g of coffee."
+        },
+        {
+          "q": "Is espresso supposed to be a little sour?",
+          "a": "A little brightness is normal, especially with a light roast. It should come with sweetness and some body. If the shot is sharp, thin and makes you wince, it's under-extracted."
+        },
+        {
+          "q": "Can I use regular ground coffee for espresso?",
+          "a": "Only in a dual wall (pressurized) basket, and even there a bag labeled for espresso works better. In a single wall basket, coffee ground for drip is too coarse, so the water races through and the shot tastes sour."
+        }
+      ]
+    },
+    {
+      "related": [
+        "why-is-my-coffee-sour",
+        "why-is-my-coffee-bitter",
+        "best-burr-coffee-grinders",
+        "gifts-for-espresso-lovers"
+      ]
+    }
+  ]
+}
