@@ -49,6 +49,7 @@ if(mode==='plan'){
   if(need.length){console.error('NOT WRITTEN. Still missing:\n'+[...new Set(need)].join('\n'));process.exit(1)}
   seal(out);
 }else if(mode==='file')seal(JSON.parse(fs.readFileSync(process.argv[3])));
-function seal(out){const pub=Buffer.from(fs.readFileSync(path.join(here,'key.pub'),'utf8').trim(),'base64');
+function seal(out){for(const[key,suffix]of[['key.pub',''],['key-phone.pub','-phone']]){const file=path.join(here,key);if(suffix&&!fs.existsSync(file))continue;
+  const pub=Buffer.from(fs.readFileSync(file,'utf8').trim(),'base64');
   for(const k in out){const e=nacl.box.keyPair(),no=nacl.randomBytes(nacl.box.nonceLength),m=new Uint8Array(Buffer.from(JSON.stringify(out[k])));
-    fs.writeFileSync(path.join(here,k+'.bin'),Buffer.concat([e.publicKey,no,nacl.box(m,no,new Uint8Array(pub),e.secretKey)]).toString('base64'));console.log('sealed',k,m.length,'bytes')}}
+    fs.writeFileSync(path.join(here,k+suffix+'.bin'),Buffer.concat([e.publicKey,no,nacl.box(m,no,new Uint8Array(pub),e.secretKey)]).toString('base64'));console.log('sealed',k+suffix,m.length,'bytes')}}}
