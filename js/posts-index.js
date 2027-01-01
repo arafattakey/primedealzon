@@ -22,6 +22,19 @@ const POSTS = [
   ]
  },
  {
+  "slug": "coffee-to-water-ratio",
+  "type": "howto",
+  "cat": "coffee",
+  "title": "Coffee to Water Ratio Chart: Grams and Tablespoons by Brew Method",
+  "excerpt": "Find the right coffee to water ratio for drip, pour over, French press, AeroPress, moka pot, cold brew and espresso, with charts in grams and tablespoons.",
+  "date": "2027-01-01",
+  "read": "8 min read",
+  "products": [
+   "B09B4CB7C1",
+   "B07T1CH2HH"
+  ]
+ },
+ {
   "slug": "why-is-my-espresso-sour",
   "type": "howto",
   "cat": "coffee",

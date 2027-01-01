@@ -1,0 +1,210 @@
+{
+  "slug": "coffee-to-water-ratio",
+  "type": "howto",
+  "cat": "coffee",
+  "keyword": "coffee to water ratio",
+  "title": "Coffee to Water Ratio Chart: Grams and Tablespoons by Brew Method",
+  "excerpt": "Find the right coffee to water ratio for drip, pour over, French press, AeroPress, moka pot, cold brew and espresso, with charts in grams and tablespoons.",
+  "date": "2027-01-01",
+  "read": "8 min read",
+  "body": [
+    {
+      "p": "Start with 1 gram of coffee for every 16 grams of water (1:16). That's about 15 g, or 3 level tablespoons, for 8 oz of water, and about 22 g for 12 oz. It suits drip and pour over. Use a little more coffee for French press (1:15), and much more for cold brew and espresso. If the cup is too strong, move toward 1:18. If it's too weak, move toward 1:14."
+    },
+    {
+      "p": "If you've followed the scoop chart that came with a drip machine and the coffee tastes thin, the chart is probably why. The ones we read work out to about half this strength. There's a pot-by-pot fix below."
+    },
+    {
+      "h": "Coffee to water ratio chart by brew method"
+    },
+    {
+      "p": "Ratios are by weight, with coffee first. Treat them as starting points, since good recipes vary by a step or two in either direction."
+    },
+    {
+      "table": {
+        "head": ["Method", "Start here", "Usual range", "Example"],
+        "rows": [
+          ["Drip machine", "1:16", "1:15 to 1:18", "55 g coffee, 887 g water (the 6-cup line)"],
+          ["Pour over", "1:16", "1:15 to 1:17", "22 g coffee, 350 g water"],
+          ["French press", "1:15", "1:12 to 1:17", "30 g coffee, 450 g water"],
+          ["AeroPress", "1:14", "1:6 to 1:16", "16 g coffee, 225 g water"],
+          ["Moka pot", "Set by the basket", "About 1:10 to 1:12", "Fill the basket level, water to just below the valve"],
+          ["Cold brew, ready to drink", "1:8", "1:8 to 1:15", "100 g coffee, 800 g water"],
+          ["Cold brew concentrate", "1:5", "1:4 to 1:6", "150 g coffee, 750 g water, then dilute"],
+          ["Espresso", "1:2", "1:1.5 to 1:3", "18 g coffee in, 36 g espresso out"]
+        ]
+      }
+    },
+    {
+      "p": "Two rows work differently. Espresso compares dry coffee with the liquid in the cup, not with the water you put in the machine. And a moka pot makes the choice for you: Bialetti's instructions are to fill the basket without tamping and add water to just below the safety valve. If moka coffee is too strong, add hot water to your cup rather than underfilling the basket."
+    },
+    {
+      "h": "How much coffee per cup, in grams and tablespoons"
+    },
+    {
+      "p": "The tablespoon column is for 1:16 and assumes 5 g of ground coffee per level tablespoon. One milliliter of water weighs one gram, so you can weigh water on the same scale."
+    },
+    {
+      "table": {
+        "head": ["Water", "Strong 1:15", "Standard 1:16", "Light 1:18", "Level tbsp (1:16)"],
+        "rows": [
+          ["8 oz (237 g)", "16 g", "15 g", "13 g", "3"],
+          ["10 oz (296 g)", "20 g", "18 to 19 g", "16 g", "3 1/2 to 4"],
+          ["12 oz (355 g)", "24 g", "22 g", "20 g", "4 1/2"],
+          ["17 oz (500 g)", "33 g", "31 g", "28 g", "6"],
+          ["34 oz (1,000 g)", "67 g", "63 g", "56 g", "12 1/2"]
+        ]
+      }
+    },
+    {
+      "p": "For any other amount, divide the grams of water by 16. To go the other way, multiply the grams of coffee you have by 16. If you have 25 g of beans left in the bag, use 400 g of water, which makes one big mug."
+    },
+    {
+      "h": "Why your drip machine's scoop chart makes weak coffee"
+    },
+    {
+      "p": "Two things go wrong at once. First, a \"cup\" on a coffee maker isn't a measuring cup. Ninja's manual for the CE251 puts the 12-cup line at 60 fl oz, which is 5 oz per cup. A manual for an older Cuisinart 5-cup machine says the same: a cup of coffee is 5 oz."
+    },
+    {
+      "p": "Second, both manuals suggest 1 level tablespoon per cup. At 5 g a spoon, that's 5 g of coffee for 148 g of water, or about 1:30. Even if your coffee is dense and a level spoon holds 7 g, it's still only about 1:21. For comparison, the Specialty Coffee Association's recommendation is 55 g per liter, about 1:18. Both manuals do say to adjust the amount to taste, and this is the adjustment most people need."
+    },
+    {
+      "table": {
+        "head": ["Fill line on the machine", "Actual water", "Typical scoop chart", "What 1:16 needs", "What 1:18 needs"],
+        "rows": [
+          ["4 cups", "20 oz (591 g)", "4 tbsp, about 20 g", "37 g, about 7 1/2 tbsp", "33 g"],
+          ["6 cups", "30 oz (887 g)", "6 tbsp, about 30 g", "55 g, about 11 tbsp", "49 g"],
+          ["8 cups", "40 oz (1,183 g)", "8 tbsp, about 40 g", "74 g, about 15 tbsp", "66 g"],
+          ["10 cups", "50 oz (1,478 g)", "10 tbsp, about 50 g", "92 g, about 18 tbsp", "82 g"],
+          ["12 cups", "60 oz (1,774 g)", "12 tbsp, about 60 g", "111 g, about 22 tbsp", "99 g"]
+        ]
+      }
+    },
+    {
+      "h": "Check the basket limit before you double the scoops"
+    },
+    {
+      "p": "Filter baskets have a maximum dose, and going past it can send hot water and grounds over the side. It can be lower than you'd expect. That Cuisinart 5-cup manual caps the basket at 5 tablespoons and warns that more may overflow. Look for \"maximum capacity\" in your own manual."
+    },
+    {
+      "p": "If the dose you want doesn't fit, brew less water instead of cramming in more coffee. With a 5-tablespoon limit (about 25 g), filling to the 3-cup line gives roughly 1:18. You get one big mug of proper coffee rather than five small weak ones."
+    },
+    {
+      "h": "Why you get less coffee than the water you poured"
+    },
+    {
+      "p": "Wet grounds hold on to water, roughly 2 g for every gram of coffee in drip and pour over. Brew 22 g of coffee with 350 g of water and only about 306 g reaches the mug. The ratio is still 1:16, because it counts the water you pour and not the coffee you get."
+    },
+    {
+      "p": "To end up with a full 12 oz in the mug, use about 25 g of coffee and 405 g of water. For 8 oz in the mug, use about 17 g and 270 g."
+    },
+    {
+      "h": "How to find your own ratio"
+    },
+    {
+      "ul": [
+        "Step 1: Brew at 1:16 with your usual beans and grind. Weigh the coffee and the water, and write both down.",
+        "Step 2: Taste it once it has cooled for a few minutes. Very hot coffee hides a lot of flavor.",
+        "Step 3: Decide if the problem is strength (weak or heavy) or flavor (sour or bitter).",
+        "Step 4: If it's strength, keep the water the same and change the coffee by about 2 g per mug.",
+        "Step 5: If it's flavor, leave the ratio alone and change the grind. Go finer for sour, coarser for bitter.",
+        "Step 6: Change one thing per brew. When you like the result, write it on the bag or canister."
+      ]
+    },
+    {
+      "h": "Weak or sour? Strong or bitter? What to change first"
+    },
+    {
+      "table": {
+        "head": ["Your coffee tastes", "Change this first", "How much"],
+        "rows": [
+          ["Watery, but not sour or bitter", "Add coffee", "One step, such as 1:16 to 1:15"],
+          ["Too heavy, but the flavor is good", "Use less coffee, or add hot water to the cup", "One step, or a splash at a time"],
+          ["Sour and thin", "Grind finer", "One or two clicks"],
+          ["Bitter and dry", "Grind coarser", "One or two clicks"],
+          ["Weak and bitter together", "Grind coarser, then add coffee next time", "One or two clicks, then one step"]
+        ]
+      }
+    },
+    {
+      "p": "The ratio is mostly a strength control. In a 2021 study of steeped coffee, the kind you make in a French press, published in Scientific Reports, researchers found that strength fell in step as more water was used per gram of coffee. The share of each ground that dissolved stayed near 21% across a wide range of ratios. That test was on fully steeped coffee. In a drip machine, a bigger dose also changes how the water flows through, so you may need a slightly coarser grind after a big jump."
+    },
+    {
+      "h": "Measuring without a scale"
+    },
+    {
+      "ul": [
+        "Use 3 level tablespoons per 8 oz of water for about 1:16, or 2 level tablespoons per 6 oz for about 1:18.",
+        "Level the spoon every time. A heaped one can hold half as much again.",
+        "Don't trust the word \"scoop\". Some are 2 tablespoons, while the Ninja's built-in scoop is 1.",
+        "Dark roast is lighter for its size, so add a little extra when you switch from a light or medium roast.",
+        "Measure water with a kitchen measuring cup (8 oz), not the lines on the carafe."
+      ]
+    },
+    {
+      "tip": "Have access to a scale only once? Weigh 10 level scoops of your usual coffee and divide by 10. Write the number on your canister. That beats any chart online, including ours, because it uses your scoop and your beans."
+    },
+    {
+      "h": "Gear that helps you hit the ratio"
+    },
+    {
+      "p": "A basic kitchen scale is enough for drip coffee and French press. These picks were all in stock on Amazon the day we published."
+    },
+    {
+      "p": "The Greater Goods coffee scale reads to 0.1 g and has a built-in timer, which helps most with pour over and AeroPress. Owners often say it made their daily cup consistent. The usual complaints are that it can switch itself off during a long brew and that the display is hard to see under a wide carafe."
+    },
+    {
+      "product": "B09B4CB7C1"
+    },
+    {
+      "p": "For pour over, a gooseneck kettle makes it much easier to stop at exactly 350 g, because the stream is slow. The Cosori has temperature presets and a keep-warm setting. It holds 0.8 liters, which is plenty for two mugs but not for a big carafe."
+    },
+    {
+      "product": "B07T1CH2HH"
+    },
+    {
+      "h": "Common mistakes"
+    },
+    {
+      "ul": [
+        "Counting a 12-cup pot as 12 mugs. It's 60 oz, or about five 12 oz mugs.",
+        "Mixing units, such as grams of coffee per fluid ounce. Use grams for both and the math stays easy.",
+        "Grinding finer to make coffee stronger. It can turn bitter first. Add coffee instead.",
+        "Diluting cold brew that was already made ready to drink. Only concentrate needs extra water.",
+        "Changing the ratio, the grind and the beans on the same day. You won't know which one helped."
+      ]
+    },
+    {
+      "faq": [
+        {
+          "q": "What is the golden ratio for coffee?",
+          "a": "People usually mean a range of 1:15 to 1:18 by weight. The Specialty Coffee Association's figure is 55 g of coffee per liter of water, about 1:18. Many home brewers like it a bit stronger, so 1:16 is a good place to start."
+        },
+        {
+          "q": "How much coffee do I need for a 12-cup pot?",
+          "a": "A 12-cup pot with 5 oz cups holds 60 oz. That takes about 99 g of coffee at 1:18 or 111 g at 1:16, roughly 20 to 22 level tablespoons. Check the basket limit in your manual first. If it won't fit, brew a smaller pot."
+        },
+        {
+          "q": "Is 2 tablespoons of coffee per cup right?",
+          "a": "It's right for a 6 oz cup, where it works out to about 1:18. For an 8 oz cup it's on the weak side, so use 3 level tablespoons."
+        },
+        {
+          "q": "Does the ratio change for light and dark roasts?",
+          "a": "By weight, you can keep the same ratio and adjust to taste. By the spoon, you do need to adjust, because dark roast weighs less per tablespoon."
+        },
+        {
+          "q": "Does a stronger ratio mean more caffeine?",
+          "a": "Yes, if the mug is the same size. More ground coffee in the same amount of water puts more caffeine in the cup. Adding hot water afterward makes it taste lighter but doesn't remove any caffeine."
+        }
+      ]
+    },
+    {
+      "related": [
+        "how-much-coffee-for-french-press",
+        "best-drip-coffee-makers",
+        "pour-over-coffee-starter-kit",
+        "why-is-my-coffee-bitter"
+      ]
+    }
+  ]
+}
