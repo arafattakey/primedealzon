@@ -353,7 +353,7 @@ function giftHubHtml(r) {
 /* Body blocks a post may use (validated by tools/build.mjs):
  *   { h } heading · { p } paragraph · { ul: [] } checklist · { product: ASIN } product card
  *   { pros: [] } / { cons: [] } owner-reported pros and cons · { table: { head: [], rows: [[]] } } comparison table
- *   { faq: [{ q, a }] } questions (also emitted as FAQPage JSON-LD) · { tip } highlighted tip · { related: [slug] } Read next links */
+ *   { faq: [{ q, a }] } questions (also emitted as FAQPage JSON-LD) · { tip } highlighted tip · { related: [slug] } Read next cards */
 const BLOCKS = ["h", "p", "ul", "product", "pros", "cons", "table", "faq", "tip", "related"];
 
 const slugify = s => String(s).toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
@@ -374,9 +374,11 @@ function blockHtml(b, id) {
   if (b.faq) return `<div class="faq">${b.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("")}</div>`;
   if (b.tip) return `<p class="tip"><strong>Tip:</strong> ${esc(b.tip)}</p>`;
   if (b.related) {
-    const links = b.related.map(s => POSTS.find(p => p.slug === s)).filter(Boolean)
-      .map(p => `<a href="${guideUrl(p.slug)}">${esc(p.title)}</a>`);
-    return links.length ? `<p class="read-next"><strong>Read next:</strong> ${links.join(" · ")}</p>` : "";
+    const cards = b.related.map(s => POSTS.find(p => p.slug === s)).filter(Boolean).map(p => {
+      const text = p.title + " " + p.slug;
+      return `<a class="card rn-card" href="${guideUrl(p.slug)}"><span class="tp-art art-${p.cat} kind-${kindOf(text) || "none"}">${icon(artIcon(text, p.cat))}</span><span class="tp-body"><span class="tp-label">${postType(p).one}</span><strong>${esc(p.title)}</strong></span></a>`;
+    });
+    return cards.length ? `<nav class="read-next" aria-label="Read next"><p class="tp-title">Read next</p><div class="rn-grid">${cards.join("")}</div></nav>` : "";
   }
   return "";
 }

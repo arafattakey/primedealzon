@@ -52,7 +52,7 @@ https://primedealzon.com/ (GitHub Pages, custom domain since 2026-11-09)
    - `type`: `guide` (best-of roundups, gift guides), `review` (one product), `compare` (X vs Y), `howto`.
    - `keyword`: the one search phrase the post targets. Each keyword can only be used by one post.
    - Optional fields: `updated` (YYYY-MM-DD) and `priority` (a higher number pins the post to the top, e.g. seasonal guides).
-   - Body blocks: `{ h }`, `{ p }`, `{ ul: [] }`, `{ product: ASIN }`, `{ pros: [] }`, `{ cons: [] }`, `{ table: { head: [], rows: [[]] } }`, `{ faq: [{ q, a }] }` (also emitted as FAQPage JSON-LD), `{ tip }`, `{ related: [slug] }`.
+   - Body blocks: `{ h }`, `{ p }`, `{ ul: [] }`, `{ product: ASIN }`, `{ pros: [] }`, `{ cons: [] }`, `{ table: { head: [], rows: [[]] } }`, `{ faq: [{ q, a }] }` (also emitted as FAQPage JSON-LD), `{ tip }`, `{ related: [slug] }` ("Read next" cards: icon, post type, title).
 2. Run `node tools/build.mjs --check`, then `node tools/build.mjs`. The build **fails** on any of these:
    - a missing field, or a title over 70 characters
    - an unknown product or related slug
