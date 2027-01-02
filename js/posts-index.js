@@ -22,6 +22,20 @@ const POSTS = [
   ]
  },
  {
+  "slug": "coffee-grind-size-chart",
+  "type": "howto",
+  "cat": "coffee",
+  "title": "Coffee Grind Size Chart: Settings by Brew Method and Grinder",
+  "excerpt": "A coffee grind size chart for every brew method, with texture, microns and dial settings for popular grinders, plus a three-brew test to find your own number.",
+  "date": "2027-01-02",
+  "read": "8 min read",
+  "products": [
+   "B07CSKGLMM",
+   "B007F183LK",
+   "B0CC4ZNBKL"
+  ]
+ },
+ {
   "slug": "coffee-to-water-ratio",
   "type": "howto",
   "cat": "coffee",

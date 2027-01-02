@@ -1,0 +1,209 @@
+{
+  "slug": "coffee-grind-size-chart",
+  "type": "howto",
+  "cat": "coffee",
+  "keyword": "coffee grind size chart",
+  "title": "Coffee Grind Size Chart: Settings by Brew Method and Grinder",
+  "excerpt": "A coffee grind size chart for every brew method, with texture, microns and dial settings for popular grinders, plus a three-brew test to find your own number.",
+  "date": "2027-01-02",
+  "read": "8 min read",
+  "body": [
+    {
+      "p": "Grind coarse for French press and cold brew, medium for a drip machine, medium-fine for pour over and moka pot, and fine for espresso. If the coffee tastes sour or thin, go a little finer. If it tastes bitter or dry, go a little coarser. The chart below adds a texture to look for and a particle size for each method."
+    },
+    {
+      "p": "The number on your grinder's dial is a different matter. Setting 15 means pour over on one grinder, espresso on another and French press on a third, and even the maker's own advice can change between editions of the same manual. So there's a second chart for popular grinders, and a three-brew test that finds the right number for yours."
+    },
+    {
+      "h": "Coffee grind size chart by brew method"
+    },
+    {
+      "p": "The micron ranges come from Honest Coffee Guide's published chart. A micron is a thousandth of a millimeter. You can't measure that at home, so go by the texture and use the microns to compare one method with another."
+    },
+    {
+      "table": {
+        "head": ["Brew method", "Grind", "Feels like", "Microns"],
+        "rows": [
+          ["Turkish", "Extra fine", "Flour", "40 to 220"],
+          ["Espresso", "Fine", "A little finer than table salt", "180 to 380"],
+          ["Moka pot", "Medium-fine", "Between table salt and sand", "360 to 660"],
+          ["AeroPress", "Fine to medium", "Table salt to sand, depending on steep time", "320 to 960"],
+          ["Pour over (V60)", "Medium-fine", "Slightly finer than sand", "400 to 700"],
+          ["Drip machine", "Medium", "Regular sand", "300 to 900"],
+          ["Chemex", "Medium-coarse", "Rough, coarse sand", "410 to 930 (all pour over)"],
+          ["French press", "Coarse", "Sea salt", "690 to 1,300"],
+          ["Cold brew", "Coarse to extra coarse", "Sea salt to cracked peppercorns", "800 to 1,400"]
+        ]
+      }
+    },
+    {
+      "p": "The ranges overlap a lot, and that's normal. A good drip grind and a good V60 grind can be the same grind. What matters is starting in the right area and then adjusting by taste."
+    },
+    {
+      "h": "Grinder settings chart: Encore, OXO, Cuisinart and Timemore"
+    },
+    {
+      "p": "Lower numbers are finer on all of these. They're starting points, and they don't carry over from one grinder to the next."
+    },
+    {
+      "table": {
+        "head": ["Grinder", "Espresso", "Pour over", "Drip machine", "French press"],
+        "rows": [
+          ["Baratza Encore (1 to 40)", "8", "15 for V60, 20 for Chemex", "18", "28"],
+          ["Baratza Encore ESP (1 to 40)", "15", "25 for V60, 30 for Chemex", "28", "32"],
+          ["OXO Brew conical (1 to 15)", "1 to 5", "6 to 10", "6 to 10", "11 to 15"],
+          ["Cuisinart programmable conical (1 to 18)", "1 to 6", "Not listed", "7 to 12", "13 to 18"],
+          ["Timemore C3S (clicks from zero)", "5 to 10", "11 to 18 for V60", "8 to 23", "19 to 25"]
+        ]
+      }
+    },
+    {
+      "p": "The Encore, OXO and Cuisinart rows come from the makers' manuals. The OXO manual we read is for the version with a built-in scale, which has the same 1 to 15 dial. The Encore ESP row is the user guide's list as reported by Complete Home Barista, and the Timemore row is from Honest Coffee Guide, not Timemore."
+    },
+    {
+      "p": "Two warnings. An espresso number in a manual doesn't mean the grinder is good at espresso. Owners often say the OXO can't go fine enough, and the standard Encore isn't built for it either. And if you own Cuisinart's DBM-8, its manual gives no numbers at all. It just says coarse for French press and percolator, medium for drip and fine for espresso."
+    },
+    {
+      "h": "Why the charts disagree"
+    },
+    {
+      "p": "We compared editions of the Baratza Encore manual, and the advice had moved. The 2014 edition suggests 2 to 6 for espresso, 13 to 14 for drip and 30 to 32 for French press. The 2019 edition and a newer one both say 8, 18 and 28. If two charts online give you different Encore numbers, they may both be quoting Baratza."
+    },
+    {
+      "p": "The older manual also explains why no number is exact. It says the real grind size at a given setting changes with the roast, freshness, humidity, bean type and oil content. Burrs wear as well, and two grinders of the same model can be lined up slightly differently."
+    },
+    {
+      "p": "Micron charts have the same problem. Honest Coffee Guide puts drip at 300 to 900 microns, while Home Grounds estimates 800 to 1,200. Ground coffee is always a mix of large and small pieces, so the answer depends on how somebody measured it. Neither page explains its method well enough to settle it."
+    },
+    {
+      "h": "Your grinder isn't listed? Use the fraction of the dial"
+    },
+    {
+      "p": "When we lined up the three sets of manual numbers, a pattern showed up. The numbers differ, but the position on the dial is close."
+    },
+    {
+      "table": {
+        "head": ["Brew method", "Encore", "OXO", "Cuisinart conical", "Where to start on a similar dial"],
+        "rows": [
+          ["Espresso", "20%", "Up to 33%", "Up to 33%", "The bottom fifth, if it can do it"],
+          ["Drip", "45%", "40 to 67%", "39 to 67%", "Halfway"],
+          ["French press", "70%", "73 to 100%", "72 to 100%", "About three quarters"]
+        ]
+      }
+    },
+    {
+      "p": "So on an unfamiliar grinder with 30 settings, try 15 for drip and about 22 for French press. This is our own arithmetic from three manuals, so treat it as a first guess. It only works for general-purpose grinders. On espresso-focused models it breaks down, because much of the dial is reserved for fine steps. The Encore ESP puts drip at 28 of 40, which is 70%."
+    },
+    {
+      "h": "Find your own number in three brews"
+    },
+    {
+      "ul": [
+        "Step 1: Start from the chart or the dial fraction. Weigh the coffee and water, and use the same amounts every time. For one mug, 22 g of coffee and 350 g of water works for drip and pour over.",
+        "Step 2: Brew and taste it once it has cooled a little. Write down the setting and one word: sour, bitter or good.",
+        "Step 3: Move 2 settings on a 40-step dial, or 1 on a dial with 15 to 18. Go finer for sour, coarser for bitter. Throw away the first few grams, which are left over from the old setting.",
+        "Step 4: Brew again. If the taste flipped from sour to bitter, or the other way, your number is between the two.",
+        "Step 5: Brew a third time at the middle setting. Write that number on the bag of beans, along with the brew method."
+      ]
+    },
+    {
+      "p": "With pour over you can also use a clock. A one-mug V60 usually finishes in around 3 minutes. Much faster suggests the grind is too coarse, and much slower suggests it's too fine. French press and cold brew don't give you that clue, because you choose the time yourself."
+    },
+    {
+      "tip": "Turn the dial finer only while the grinder is running or completely empty. Baratza and OXO both say to adjust with the motor running. Beans caught between still burrs can jam the grinder or damage it."
+    },
+    {
+      "h": "Too fine or too coarse? How to tell"
+    },
+    {
+      "table": {
+        "head": ["What you notice", "What it means", "What to change"],
+        "rows": [
+          ["Sour, thin, gone quickly", "Too coarse", "Go finer"],
+          ["Bitter, dry, lingering", "Too fine", "Go coarser"],
+          ["Sour and bitter together", "Uneven grind, with dust and chunks", "Clean the burrs, or replace a blade grinder"],
+          ["French press plunger is hard to push", "Too fine", "Go coarser. Don't force the plunger"],
+          ["Sludge in the bottom of the cup", "Too fine, or lots of dust", "Go coarser and pour gently"],
+          ["Drip basket overflows or drains slowly", "Too fine, or too much coffee", "Go coarser, then check the dose"],
+          ["Right flavor, but weak", "Not a grind problem", "Use more coffee"]
+        ]
+      }
+    },
+    {
+      "h": "When to change a setting that works"
+    },
+    {
+      "ul": [
+        "New beans: light roasts are harder to extract, so try a step finer. Dark roasts give up flavor easily, so try a step coarser.",
+        "A much bigger batch: in drip and pour over, a deeper bed of coffee slows the water. Go a step coarser.",
+        "An older bag: if coffee you liked starts tasting flat or thin, one step finer may help for a few days. Fresh beans help more.",
+        "After cleaning: if you took the burrs out, check that they're seated properly, then taste before you trust the old number."
+      ]
+    },
+    {
+      "h": "No burr grinder?"
+    },
+    {
+      "p": "A blade grinder has no settings, only time. Pulse for a second or two, shake it, and repeat until the biggest pieces look right for your brewer. You'll still get dust and chunks together. It's more forgiving in a French press or cold brew than in a pour over."
+    },
+    {
+      "p": "Coffee sold already ground is normally a medium grind meant for drip machines. In a French press, expect more sludge. In an espresso basket without a pressurized bottom, the water will rush through. Many shops and roasters will grind a bag for you if you name the brewer."
+    },
+    {
+      "h": "Grinders that make this easier"
+    },
+    {
+      "p": "You don't need a new grinder to use these charts. If yours has no settings, or the grind is never even, these three cover most kitchens. All were in stock on Amazon the day we published."
+    },
+    {
+      "p": "The OXO Brew is the simple choice for drip, pour over and French press. It has 15 main settings with smaller steps between them, and owners often mention low static. The common complaints are that it isn't fine enough for real espresso and that very oily beans can clog it."
+    },
+    {
+      "product": "B07CSKGLMM"
+    },
+    {
+      "p": "The Baratza Encore has 40 settings, a published number for each common brew method, and replacement parts sold separately. It has no timer. Owners report that burr rings and gaskets wear over time, though these are usually cheap repairs."
+    },
+    {
+      "product": "B007F183LK"
+    },
+    {
+      "p": "The Timemore C3S is a hand grinder for one or two mugs at a time. It's quiet and needs no outlet. Expect around a minute of cranking per cup, and check the setting before you start, because some owners say the dial shifts when it's bumped."
+    },
+    {
+      "product": "B0CC4ZNBKL"
+    },
+    {
+      "faq": [
+        {
+          "q": "What grind size is best for a drip coffee maker?",
+          "a": "Medium, about the texture of regular sand. On a Baratza Encore that's around 18. On the OXO it's 6 to 10. On other general-purpose grinders, start near the middle of the dial."
+        },
+        {
+          "q": "Does a finer grind make coffee stronger?",
+          "a": "It pulls more out of the same coffee, so the cup can taste stronger. Go too far and it turns bitter. If the flavor is good but weak, add more coffee and leave the grind alone."
+        },
+        {
+          "q": "Why don't my grinder settings match someone else's?",
+          "a": "Dial numbers aren't a standard unit. Each maker picks its own scale, and the grind at a given number also shifts with the beans, the burrs and how the grinder was put together. Copy the texture, not the number."
+        },
+        {
+          "q": "Does cold brew need the coarsest setting?",
+          "a": "Not always. Coarse, like sea salt, is a good start. If your cold brew tastes thin or sour after a full steep, go a step or two finer before you add hours."
+        },
+        {
+          "q": "Can I use one grind size for everything?",
+          "a": "A medium grind works in a drip machine and is passable in an AeroPress or pour over. It makes a French press muddy, and it won't work for espresso in a standard basket."
+        }
+      ]
+    },
+    {
+      "related": [
+        "best-burr-coffee-grinders",
+        "coffee-to-water-ratio",
+        "why-is-my-coffee-bitter",
+        "why-is-my-coffee-sour"
+      ]
+    }
+  ]
+}
